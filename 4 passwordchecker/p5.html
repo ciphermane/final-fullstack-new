@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Password Checker</title>
+
+    <style>
+
+        .password-strength{
+            margin-top:10px;
+            width:250px;
+        }
+
+        .strength-meter{
+            height:20px;
+            margin-top:10px;
+        }
+
+        .very-weak{
+            background:red;
+        }
+
+        .weak{
+            background:orange;
+        }
+
+        .medium{
+            background:yellow;
+        }
+
+        .strong{
+            background:lightgreen;
+        }
+
+        .very-strong{
+            background:green;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Password Strength Checker</h2>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter Password">
+
+    <div class="password-strength">
+        <div class="strength-meter"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="strengthchecker.js"></script>
+
+</body>
+
+</html>
