@@ -109,3 +109,20 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.card {
+  width: 300px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  color: black;
+}
+
+.card h2,
+.card h3 {
+  color: black;
+}
+
+.card p {
+  color: #555;
+}
